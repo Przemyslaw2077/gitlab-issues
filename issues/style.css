@@ -1,0 +1,41 @@
+table.excel {
+  border-collapse: collapse;
+  font-family: Calibri, sans-serif;
+  font-size: 14px;
+  text-align: left;
+}
+
+table.excel th,
+table.excel td {
+  border: 1px solid #d4d4d4;
+  /* padding: 6px 6px; */
+}
+
+table.excel th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 600px;
+}
+.flex-container {
+  display: flex;
+  gap: 20px;
+}
+
+
